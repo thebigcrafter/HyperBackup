@@ -9,7 +9,7 @@
     },
     "require-dev": {
         "pocketmine/pocketmine-mp": "^4.3",
-        "phpstan/phpstan": "^1.5",
+        "phpstan/phpstan": "^2.4",
         "friendsofphp/php-cs-fixer": "^3.8"
     },
     "license": "GPL-3.0-only",
